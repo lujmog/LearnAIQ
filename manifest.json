@@ -1,0 +1,11 @@
+{
+  "name": "LearnAIQ",
+  "short_name": "LearnAIQ",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF9F5",
+  "theme_color": "#B97982",
+  "icons": [
+    { "src": "https://media.base44.com/images/public/6ac10c9c17c9cbffa98cad95/fc331ff37_0DF12634-F664-4373-BC4A-39C8FC472B19.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
